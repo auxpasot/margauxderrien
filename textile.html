@@ -1,0 +1,134 @@
+
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Textile — Mon portfolio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body class="page-textile">
+
+    <main>
+        <section class="banniere-textile">
+            
+            <div
+                class="motif-pixels"
+                id="motif-pixels"
+                aria-hidden="true">
+            </div>
+            <div class="titre-banniere">
+                <h1>Textile</h1>
+                <p>Matière, mouvement et décoration.</p>
+            </div>
+    
+
+        </section>
+        <section class="photo-textile">
+            <button class="fleche-projet gauche"
+            type="button"
+            aria-label="Projet précédent">
+            &#10094;        
+        </button>
+
+        <img 
+        id="image-projet"
+        src="images/rideaux-crochet.jpg"
+        alt="Photographie du projet textile">
+
+            <button class="fleche-projet droite"
+            type="button"
+            aria-label="Projet suivant">
+            &#10095    
+        </button>
+        
+        <p class="legende-textile" id="legende-projet">
+            Rideaux en crochet · 2026
+        </p>
+        </section>
+
+        
+ 
+    </main>
+
+
+<script>
+window.motifPixels = [
+    "00000000000000000000000",
+    "00000000000000000000000",
+    "00000000011011000000000",
+    "00000000011011000000000",
+    "00000001100100110000000",
+    "00000001101110011000000",
+    "00000000011111000000000",
+    "00000001101110011000000",
+    "00000001100100110000000",
+    "00000000011011000000000",
+    "00000100000100000100000",
+    "00001011000100011010000",
+    "00000001100100110000000",
+    "00000000111111100000000",
+    "00000000000000000000000",
+    "00000000000000000000000",
+    "00000000000000000000000",
+    "00000000000000000000000"
+];
+</script>
+
+<script src="banniere.js"></script>
+   
+
+<script>
+
+const projets = [
+    {
+        image: "images/rideaux-crochet.jpg",
+        motif: "images/rideaux-crochet.jpg",
+        legende: "Les fleurs chevalresques · 2026",
+        alt: "Photographie du premier projet textile"
+    },
+    {
+        image: "images/tapisserie-crochet.png",
+        motif: "images/tapisserie-crochet.jpg",
+        legende: "La cuillette · 2026",
+        alt: "Photographie du deuxième projet textile"
+    },
+    {
+        image: "images/raconter-oeuvre.png",
+        motif: "images/raconter-oeuvre.png",
+        legende: "Tissu étoilé · 2025",
+        alt: "Photographie du troisième projet textile"
+    }
+];
+
+let projetActuel = 0;
+
+const imageProjet = document.getElementById("image-projet");
+const legendeProjet = document.getElementById("legende-projet");
+
+document.querySelector(".fleche-projet.gauche").addEventListener("click", () => {
+    afficherProjet(projetActuel - 1);
+});
+
+document.querySelector(".fleche-projet.droite").addEventListener("click", () => {
+    afficherProjet(projetActuel + 1);
+});
+function afficherProjet(index) {
+    projetActuel = (index + projets.length) % projets.length;
+
+    imageProjet.src = projets[projetActuel].image;
+    imageProjet.alt = projets[projetActuel].alt;
+    legendeProjet.textContent = projets[projetActuel].legende;
+
+    document.getElementById("motif-pixels").style.backgroundImage =
+        `url("${projets[projetActuel].motif}")`;
+
+    animerMotif();
+}
+
+</script> 
+
+</body>
+</html>

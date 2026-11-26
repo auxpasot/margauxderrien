@@ -1,0 +1,170 @@
+
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vidéo — Mon portfolio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body class="page-video">
+
+    <main>
+        <section class="banniere-textile">
+
+            <div
+                class="motif-pixels"
+                id="motif-pixels"
+                aria-hidden="true">
+            </div>
+
+            <div class="titre-banniere">
+                <h1>Vidéos</h1>
+                <p>Images, narration et montage.</p>
+            </div>
+
+        </section>
+      <div class="carrousel-projets">
+    <div class="piste-projets">
+
+        <div class="diapositive-projet">
+
+            <section class="video-projet">
+
+                <div class="video-conteneur">
+
+                    <video class="video-huppe" autoplay muted loop playsinline>
+                        <source src="images/video-huppe.mp4" type="video/mp4">
+                    </video>
+
+                    <button class="bouton-son" type="button" aria-label="Activer le son">
+                        <svg viewBox="0 0 24 24">
+                            <path d="M11 5 6 9H3v6h3l5 4V5Z"/>
+                            <path class="ondes-son" d="M15.5 8.5a5 5 0 0 1 0 7"/>
+                            <path class="barre-son" d="M4 4L20 20"/>
+                        </svg>
+                    </button>
+
+                </div>
+
+                <div class="texte-huppe">
+                    <h2>Court-Métrage : Sale.huppe</h2>
+                    <p>
+                        Le mot "salope" prend racine du mot huppe. Un oiseau perçu comme sale, lubrique et désordonné.
+                        <br><br>
+                        Nous voulions aborder le rituel de séduction contemporain. Aujourd'hui, la séduction passe principalement à travers nos téléphones : une forme de parade nuptiale moderne.
+                        <br>
+                        A travers ce projet, nous souhaitons mettre l'accent sur un aspect en particulier : notre ressenti en tant que femmes face aux messages violents que nous pouvons recevoir. L'objectif est de dénoncer l'aisance avec laquelle certains hommes agressent.
+                        <br><br>
+                        Amandine GENIN & Margaux DERRIEN
+                    </p>
+                </div>
+
+            </section>
+
+            <section class="galerie-huppe">
+                <img src="images/huppe1.jpg" alt="">
+                <img src="images/huppe2.jpg" alt="">
+                <img src="images/huppe3.jpg" alt="">
+                <img src="images/huppe4.jpg" alt="">
+                <img src="images/huppe5.jpg" alt="">
+                <img src="images/huppe6.jpg" alt="">
+                <img src="images/huppe7.jpg" alt="">
+            </section>
+
+            <button class="fleche-projet suivante" type="button" aria-label="Projet suivant">
+                &#10095;
+            </button>
+
+        </div>
+        <div class="diapositive-projet">
+
+            <section class="video-projet">
+
+                <div class="video-conteneur">
+
+                    <video class="video-suede" autoplay muted loop playsinline>
+                        <source src="images/nom-de-ta-video.mp4" type="video/mp4">
+                    </video>
+
+                    <button class="bouton-son" type="button" aria-label="Activer le son">
+                        <svg viewBox="0 0 24 24">
+                            <path d="M11 5 6 9H3v6h3l5 4V5Z"/>
+                            <path class="ondes-son" d="M15.5 8.5a5 5 0 0 1 0 7"/>
+                            <path class="barre-son" d="M4 4L20 20"/>
+                        </svg>
+                    </button>
+
+                </div>
+
+                <div class="texte-huppe">
+                    <h2>Bande Annonce : E.T.</h2>
+                    <p>
+                        La demande était de reproduire une bande annonce à l'identique avec le moindre budget, comme dans le film "Be Kind Rewind" de Michel Gondry en 2008. 
+                        <br>
+                        Avec mon groupe, nous avons choisi la bande annonce de E.T.
+                        <br>
+                        Nous avions interdiction d'utilisé des effets spéciaux, même pour les textes. Le but était de trouver des systèmes D pour créer.
+                    </p>
+                </div>
+
+            </section>
+
+            <button class="fleche-projet precedente" type="button" aria-label="Projet précédent">
+                &#10094;
+            </button>
+
+        </div>
+
+    </div>
+</div>
+
+<div class="lightbox" id="lightbox">
+
+    <span class="fermer-lightbox">&times;</span>
+
+    <button class="fleche-lightbox precedente" aria-label="Photo précédente">
+        &#10094;
+    </button>
+
+    <img src="" alt="" id="image-agrandie">
+
+    <button class="fleche-lightbox suivante" aria-label="Photo suivante">
+        &#10095;
+    </button>
+
+</div>
+
+
+    </main>
+
+    <script>
+        window.motifPixels = [
+        "00000000000000000000000",
+        "00000000000000000000000",
+        "00000000000000000000000",
+        "00000000000000000000000",
+        "00000000000000000000000",
+        "00000000001110000000000",
+        "00000000010001000000000",
+        "00000001101110110000000",
+        "00000001011011010000000",
+        "00000001010001010000000",
+        "00000001011011010000000",
+        "00000001101110110000000",
+        "00000000010001000000000",
+        "00000000001110000000000",
+        "00000000000000000000000",
+        "00000000000000000000000",
+        "00000000000000000000000",
+        "00000000000000000000000"
+];
+    </script>
+
+    <script src="banniere.js"></script>
+    <script src="galerie.js"></script>
+    
+</body> 
+</html>
